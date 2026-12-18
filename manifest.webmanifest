@@ -1,1 +1,25 @@
-{"name":"Werkregistratie","short_name":"Werkregistratie","lang":"nl","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#ffffff","theme_color":"#0755a4","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Werkregistratie",
+"short_name":"Werkregistratie",
+"lang":"nl",
+"start_url":"./index.html",
+"scope":"./","display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#0755a4","icons":[{"src":"icon-192.png",
+"sizes":"192x192","type":"image/png"},
+{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Reiskalender",
+  "short_name": "Reiskalender",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#003B71",
+  "icons": [
+    {
+      "src": "/images/reiskalender-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
